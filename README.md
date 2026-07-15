@@ -66,6 +66,7 @@ Features include:
 
 ## 📁 Project Structure
 
+```text
 Healthcare-Disease-Risk-Prediction/
 │
 ├── data/
@@ -113,8 +114,7 @@ Healthcare-Disease-Risk-Prediction/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-
----
+```
 
 ## 🚀 Features
 
